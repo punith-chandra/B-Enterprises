@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>BB Enterprises</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+overflow-x:hidden;
+background:#f2f2f2;
+}
+
+h1{
+box-shadow:6px 6px 8px rgba(0,0,0,0.3);
+padding:20px;
+text-align:center;
+color:#c75a2b;
+background:white;
+margin-top:50px;
+}
+
+.hero{
+position:relative;
+width:100%;
+height:500px;
+overflow:hidden;
+}
+
+.hero img{
+width:100%;
+height:500px;
+object-fit:cover;
+}
+
+/* diagonal lines overlay */
+
+.hero::after{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:repeating-linear-gradient(
+-60deg,
+rgba(255,255,255,0.15),
+rgba(255,255,255,0.15) 2px,
+transparent 2px,
+transparent 20px
+);
+pointer-events:none;
+}
+
+.hero-text{
+position:absolute;
+top:200px;
+left:100px;
+color:white;
+font-size:30px;
+font-weight:bold;
+}
+
+#container{
+width:100%;
+overflow:hidden;
+margin-top:40px;
+}
+
+#images{
+display:flex;
+gap:20px;
+transition:transform 0.1s linear;
+padding:20px;
+}
+
+.card{
+width:400px;
+background:white;
+box-shadow:4px 4px 8px rgba(0,0,0,0.2);
+text-align:center;
+border-radius:10px;
+}
+
+.card img{
+width:400px;
+height:250px;
+border-radius:10px 10px 0 0;
+}
+
+.card h3{
+color:#2c3e50;
+}
+
+.card p{
+font-size:14px;
+padding:10px;
+color:#555;
+}
+
+.info-section{
+display:flex;
+justify-content:center;
+gap:50px;
+margin:80px 0;
+}
+
+.info-box{
+width:350px;
+background:white;
+padding:30px;
+border:2px solid black;
+border-radius:15px;
+box-shadow:4px 4px 10px rgba(0,0,0,0.2);
+}
+
+footer{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+footer a{
+color:#f1c40f;
+margin:10px;
+text-decoration:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>BB Enterprises</h1>
+
+<div class="hero">
+
+<img src="https://img.freepik.com/premium-photo/amazing-business-wallpaper-4k-background_839182-1650.jpg?w=2000">
+
+<div class="hero-text">
+
+<span style="font-size:40px;">BB Enterprises</span><br><br>
+
+Digital Transformation<br><br>
+
+<span style="color:lightgreen">The key future ready</span><br><br>
+
+Business
+
+</div>
+
+</div>
+
+<div id="container">
+
+<div id="images">
+
+<div class="card">
+<img src="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202302/1600x960_1598131-adani-group-sixteen_nine.jpg?size=948:533">
+<h3>Corporate Consulting</h3>
+<p>Helping organizations adopt digital transformation.</p>
+</div>
+
+<div class="card">
+<img src="https://www.shutterstock.com/shutterstock/photos/2262448977/display_1500/stock-vector-modern-enterprise-logo-with-letter-e-concept-in-gradient-2262448977.jpg">
+<h3>Enterprise Branding</h3>
+<p>Building strong brand identity for companies.</p>
+</div>
+
+<div class="card">
+<img src="https://okcredit-blog-images-prod.storage.googleapis.com/2020/12/sme2.jpg">
+<h3>Business Growth</h3>
+<p>Strategies to scale startups and SMEs.</p>
+</div>
+
+<div class="card">
+<img src="https://www.hpe.com/content/dam/hpe/newsroom/2022/02/image-norend/hewlett-packard-enterprise-extends-leadership-in-enterprise-connectivity-with-private-5g-offering2.jpg">
+<h3>Technology Solutions</h3>
+<p>Advanced IT and connectivity services.</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="info-section">
+
+<div class="info-box">
+<h2>Company Details</h2>
+<p>
+Founded: 2016<br>
+Employees: 350<br>
+Industry: Cloud & AI Technology
+</p>
+</div>
+
+<div class="info-box">
+<h2>Company Directors</h2>
+<p>
+CEO: Daniel Carter<br>
+CTO: Sophia Miller
+</p>
+</div>
+
+</div>
+
+<script>
+
+let pos = 0;
+let image = document.getElementById("images");
+
+image.innerHTML += image.innerHTML;
+
+function move(){
+pos += 2;
+
+if(pos >= image.scrollWidth/2){
+pos = 0;
+}
+
+image.style.transform = "translateX(-"+pos+"px)";
+}
+
+setInterval(move,20);
+
+</script>
+
+<footer>
+
+<h2>BB Enterprises</h2>
+
+<p>Digital Transformation for Future Businesses</p>
+
+<p>Email: bbenterprises@gmail.com | Phone: +91 9876543210</p>
+
+<p>
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</p>
+
+<p>© 2026 BB Enterprises</p>
+
+</footer>
+
+</body>
+</html>
